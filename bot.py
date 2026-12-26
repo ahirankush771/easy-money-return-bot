@@ -38,7 +38,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
             "3.➡️ ₹5000 lagao aur ₹10000 pao💵🎉\n\n"
             "TASK 4\n"
             "4.➡️ ₹10000 lagao aur ₹20000 pao💵🎉\n\n"
-            "Neeche wale buttons or link pe tap karke Payment karo.\n\n"
+            "Neeche wale buttons or link pe tap karke Payment kare👇👇👇.\n\n"
             "PAYMENT LINK:\n\n"
             "🔗🖇️https://easy-fund-service.ahirankush771.workers.dev/\n\n"
             "👉Payment success ke baad UTR Number provide karke verify karein.\n\n"
