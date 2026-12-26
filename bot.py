@@ -58,7 +58,7 @@ async def start(update: Update, context: ContextTypes.DEFAULT_TYPE):
         )
 
 #Send Video proof
-    with open("intro.mp4", "rb") as video:
+    with open("intro.MP4", "rb") as video:
         await update.message.reply_video(
            video=video,
            caption="🎬 Proof of 200% Money Back Guarantee. for more info! contact us 👉🔗@cybersecurity_expert771"
